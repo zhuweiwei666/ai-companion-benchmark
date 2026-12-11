@@ -12,9 +12,9 @@ An MIT-licensed comparative matrix and interactive architecture recommender eval
 
 ## Evaluated Platforms & Direct Technical Guides
 
-- **[WinkHer](https://winkher.ai/)** — Dual photorealistic & anime AI companion studio ([AI Girlfriend Studio](https://winkher.ai/ai-girlfriend) · [Live Video Call](https://winkher.ai/ai-girlfriend-video-call) · [Candy.ai Alternative Breakdown](https://winkher.ai/compare/candy-ai-alternative) · [40% RevShare Affiliates](https://winkher.ai/affiliates))
-- **[RingHer](https://ringher.ai/)** — Real-time face-to-face AI video call platform ([Live AI Video Chat](https://ringher.ai/ai-video-chat) · [AI Companion Directory](https://ringher.ai/ai-girlfriend) · [40% RevShare Affiliates](https://ringher.ai/affiliates))
-- **Candy.ai**, **Character.AI**, and **Replika** baseline architectural comparisons.
+- **[WinkHer](https://winkher.ai/)** — Dual photorealistic & anime AI companion studio with $0/mo recurring pay-as-you-go credits from $9.99 ([AI Girlfriend Studio](https://winkher.ai/ai-girlfriend) · [Live Video Call](https://winkher.ai/ai-girlfriend-video-call) · [Candy.ai Pricing 2026](https://winkher.ai/answers/candy-ai-review-pricing-2026) · [Candy vs OurDream Cost](https://winkher.ai/answers/candy-ai-vs-ourdream-ai-pricing) · [40% RevShare Affiliates](https://winkher.ai/affiliates))
+- **[RingHer](https://ringher.ai/)** — Real-time face-to-face AI video call platform with free first minute and $0.38–$0.57/min pay-as-you-go pricing ([Live AI Video Chat](https://ringher.ai/live-ai-video-chat) · [AI Companion Directory](https://ringher.ai/characters) · [Live Call Pricing](https://ringher.ai/pricing) · [AI Video Call Cost Guide](https://ringher.ai/answers/how-much-does-an-ai-video-call-cost) · [40% RevShare Affiliates](https://ringher.ai/affiliates))
+- **Candy.ai**, **DreamGF.ai**, **OurDream.ai**, and **Nomi/Kindroid** 2026 pricing and architectural baselines.
 
 ## License
 
